@@ -1,0 +1,169 @@
+[
+  {
+    "id": "preset-5f-pinch-in",
+    "name": "5 dedos — Pinça fechando",
+    "enabled": true,
+    "threshold": 65,
+    "allow_finger_tolerance": false,
+    "require_click": false,
+    "repeat_on_hold": false,
+    "repeat_delay_ms": 250,
+    "repeat_interval_ms": 95,
+    "haptic": "firm",
+    "action": {
+      "type": "quick",
+      "value": "task_view"
+    },
+    "signature": {
+      "finger_count": 5,
+      "kind": "pinch_in",
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_len": 0.06,
+      "spread_delta": -0.11,
+      "rotation_deg": 0.0,
+      "duration_ms": 280,
+      "clicked": false,
+      "centroid_path": [
+        [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0],
+        [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0],
+        [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0],
+        [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0]
+      ],
+      "spread_series": [
+        1.0, 0.957, 0.913, 0.87, 0.826, 0.783, 0.739, 0.696, 0.652, 0.609, 0.565, 0.522,
+        0.478, 0.435, 0.391, 0.348, 0.304, 0.261, 0.217, 0.174, 0.13, 0.087, 0.043, 0.0
+      ]
+    }
+  },
+  {
+    "id": "preset-5f-pinch-out",
+    "name": "5 dedos — Pinça abrindo",
+    "enabled": true,
+    "threshold": 65,
+    "allow_finger_tolerance": false,
+    "require_click": false,
+    "repeat_on_hold": false,
+    "repeat_delay_ms": 250,
+    "repeat_interval_ms": 95,
+    "haptic": "firm",
+    "action": {
+      "type": "quick",
+      "value": "show_desktop"
+    },
+    "signature": {
+      "finger_count": 5,
+      "kind": "pinch_out",
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_len": 0.06,
+      "spread_delta": 0.11,
+      "rotation_deg": 0.0,
+      "duration_ms": 280,
+      "clicked": false,
+      "centroid_path": [
+        [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0],
+        [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0],
+        [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0],
+        [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0]
+      ],
+      "spread_series": [
+        0.0, 0.043, 0.087, 0.13, 0.174, 0.217, 0.261, 0.304, 0.348, 0.391, 0.435, 0.478,
+        0.522, 0.565, 0.609, 0.652, 0.696, 0.739, 0.783, 0.826, 0.87, 0.913, 0.957, 1.0
+      ]
+    }
+  },
+  {
+    "id": "preset-vol-down-1d1a",
+    "name": "Volume − (segurar 1D + 1A)",
+    "enabled": true,
+    "threshold": 68,
+    "allow_finger_tolerance": false,
+    "require_click": false,
+    "repeat_on_hold": true,
+    "repeat_delay_ms": 250,
+    "repeat_interval_ms": 95,
+    "haptic": "light",
+    "action": {
+      "type": "quick",
+      "value": "vol_down"
+    },
+    "signature": {
+      "finger_count": 2,
+      "kind": "zone_hold_tap",
+      "hold_zone": "1D",
+      "tap_zone": "1A",
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_len": 0.0,
+      "spread_delta": 0.0,
+      "rotation_deg": 0.0,
+      "duration_ms": 0,
+      "clicked": false,
+      "centroid_path": [],
+      "spread_series": []
+    }
+  },
+  {
+    "id": "preset-vol-up-1d2a",
+    "name": "Volume + (segurar 1D + 2A)",
+    "enabled": true,
+    "threshold": 68,
+    "allow_finger_tolerance": false,
+    "require_click": false,
+    "repeat_on_hold": true,
+    "repeat_delay_ms": 250,
+    "repeat_interval_ms": 95,
+    "haptic": "light",
+    "action": {
+      "type": "quick",
+      "value": "vol_up"
+    },
+    "signature": {
+      "finger_count": 2,
+      "kind": "zone_hold_tap",
+      "hold_zone": "1D",
+      "tap_zone": "2A",
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_len": 0.0,
+      "spread_delta": 0.0,
+      "rotation_deg": 0.0,
+      "duration_ms": 0,
+      "clicked": false,
+      "centroid_path": [],
+      "spread_series": []
+    }
+  },
+  {
+    "id": "preset-play-pause-1d3a",
+    "name": "Play / Pause (segurar 1D + 3A)",
+    "enabled": true,
+    "threshold": 68,
+    "allow_finger_tolerance": false,
+    "require_click": false,
+    "repeat_on_hold": false,
+    "repeat_delay_ms": 250,
+    "repeat_interval_ms": 95,
+    "haptic": "medium",
+    "action": {
+      "type": "quick",
+      "value": "play_pause"
+    },
+    "signature": {
+      "finger_count": 2,
+      "kind": "zone_hold_tap",
+      "hold_zone": "1D",
+      "tap_zone": "3A",
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_len": 0.0,
+      "spread_delta": 0.0,
+      "rotation_deg": 0.0,
+      "duration_ms": 0,
+      "clicked": false,
+      "centroid_path": [],
+      "spread_series": []
+    }
+  }
+]
